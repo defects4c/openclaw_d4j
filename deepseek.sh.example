@@ -1,0 +1,6 @@
+# Source this before running the pipeline:  source ./deepseek.sh
+# Copy to deepseek.sh and fill in your real API key (deepseek.sh is gitignored).
+
+export OPENAI_BASE_URL="https://api.deepseek.com/v1"
+export OPENAI_API_KEY="sk-REPLACE_WITH_YOUR_DEEPSEEK_KEY"
+export OPENCLAW_MODEL="deepseek-v4-flash"

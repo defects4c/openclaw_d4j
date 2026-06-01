@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OpenClaw D4J pipeline
+deepseek.sh
+d4j_results/
+*.log
+.openclaw_candidate.diff

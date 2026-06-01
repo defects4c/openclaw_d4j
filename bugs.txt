@@ -1,0 +1,10 @@
+Jsoup:27
+JacksonDatabind:23
+Compress:26
+JxPath:2
+Gson:16
+Collections:17
+Lang:46
+Math:31
+Jsoup:46
+Closure:153
